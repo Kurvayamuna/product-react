@@ -1,0 +1,32 @@
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.product-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.product-card {
+  border: 1px solid #1b1a1a;
+  padding: 15px;
+  width: 220px;
+  border-radius: 8px;
+}
+
+.product-image {
+  width: 100%;
+  height: auto;
+}
+
+.in-stock {
+  color: green;
+  font-weight: bold;
+}
+
+.out-of-stock {
+  color: red;
+  font-weight: bold;
+}
